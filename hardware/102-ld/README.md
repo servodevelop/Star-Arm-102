@@ -25,7 +25,7 @@
 | --- | --- | --- |
 | [Assembly guide](../../docs/diy-assembly/README.md#102-ld) | Main arm assembly video | ✅ Complete |
 | [step/](step/) | Whole-arm STEP assembly models | ✅ Complete |
-| [3mf/](3mf/) | 3D printing files (3MF) | — Coming soon |
+| [3mf/](3mf/) | [Download 3MF printing file (2026-12-08)](3mf/star-arm-102-ld-2026-12-08.3mf?raw=true) | ✅ Available |
 | [CAD Drawings](drawings/) | PDF / DWG drawings | ✅ Complete |
 | [URDF Models](urdf/) | [Download complete URDF package](urdf/downloads/star-arm-102-ld-hd-urdf-2026-10-21.zip?raw=true) · [Browse source](urdf/stararm102-ld-hd-description/) | ✅ Complete |
 
@@ -50,7 +50,7 @@ Left and right finger rings are named from the operator’s perspective while ho
 
 </details>
 
-3MF printing files will be provided in [3mf/](3mf/); they are not yet available. Print settings are not listed here; choose layer height, wall count and infill for your printer and filament.
+The [3MF printing file (2026-12-08)](3mf/star-arm-102-ld-2026-12-08.3mf?raw=true) in [3mf/](3mf/) arranges all **12 printed parts of 102-LD**, one instance of each, on **two plates**. The project carries a **Bambu Lab P1S / 0.4 mm nozzle** profile (0.20 mm layers, 2 walls, 15% infill, tree supports). Open it in Bambu Studio, switch to your own printer if needed, and re-slice; layer height, wall count and infill for your printer and filament remain your choice.
 
 Printed-part images are rendered from the corresponding STEP models. Fastener images are AI-generated illustrations; refer to the table text for specifications. Click an image to enlarge it.
 
