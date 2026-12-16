@@ -299,7 +299,7 @@ The **7 mechanical parts** below replace the standard gripper body and both fing
 
 Images are rendered from the [flexible-gripper whole-arm STEP](step/star-arm-102-fl-flexible-gripper-assembly-export-2026-11-01.step). Model / Specification / Part Identifier uses the English component labels from the STEP assembly tree for easy identification. The body, links and gears are ivory PLA 3D printed parts; both fingertips are white TPU 90A 3D printed parts. The left and right links have identical geometry and are distinguished by their installation positions, with one of each required.
 
-Part models and drawings are available in the [flexible-gripper directory](../flexible-gripper/); 3MF printing files are coming soon.
+Download the [PLA gripper parts (3MF)](../flexible-gripper/3mf/flexible-gripper-pla.3mf?raw=true) and [TPU fingertips (3MF)](../flexible-gripper/3mf/flexible-gripper-tpu.3mf?raw=true). Part models and drawings are in the [flexible-gripper directory](../flexible-gripper/).
 
 <table width="100%">
 <thead>
@@ -379,7 +379,7 @@ Part models and drawings are available in the [flexible-gripper directory](../fl
 
 1080p at 60fps applies to MJPG output; YUV at 1920 × 1080 is limited to 5fps. The datasheet specifies an object distance of 70cm to infinity, so close-range gripper imaging needs verification. The 100° field of view is not identified as horizontal, vertical or diagonal.
 
-The third-person desktop camera base serves a different mounting arrangement and is excluded here; see the [camera-module directory](../camera-module/) for those resources.
+The third-person desktop camera base serves a different mounting arrangement and is excluded here; see the [camera-module directory](../camera-module/) for those resources. Download the [camera-module printing file (3MF)](../camera-module/3mf/camera-module.3mf?raw=true).
 
 <table width="100%">
 <thead>

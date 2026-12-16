@@ -56,7 +56,7 @@
 
 三个型号的目录结构一致：整机 STEP 装配模型直接放在 step/；3mf/ 用于提供 3D 打印文件。[102-FL 的 3MF 文件](102-fl/3mf/)与 [102-LD 的 3MF 文件](102-ld/3mf/)已提供，HD 文件待提供。下方展开 LD 的目录，各型号的 README 内含对应 BOM。
 
-配件目录仅存放 `step/`、`3mf/` 和 `drawings/`；3MF 文件待提供。柔性夹爪和摄像头模组的 BOM 集中在 102-FL 页面。
+配件目录提供 STEP 模型、图纸，以及[柔性夹爪 3MF 打印文件](flexible-gripper/3mf/)和[摄像头模组 3MF 打印文件](camera-module/3mf/)。柔性夹爪和摄像头模组的 BOM 集中在 102-FL 页面。
 
 ```text
 hardware/

@@ -299,7 +299,7 @@
 
 图片取自[柔性夹爪版整机 STEP](step/star-arm-102-fl-flexible-gripper-assembly-export-2026-11-01.step)。“型号／规格／零件标识”栏采用 STEP 中的英文零件名称，便于在装配树中定位。主体、连杆和齿轮为象牙白 PLA 3D 打印件，左右指尖为白色 TPU 90A 3D 打印件。左右连杆几何相同，按安装位置区分，各需 1 件。
 
-零件模型与图纸见[柔性夹爪目录](../flexible-gripper/)；3MF 打印文件待提供。
+下载[柔性夹爪 PLA 打印件（3MF）](../flexible-gripper/3mf/flexible-gripper-pla.3mf?raw=true)和 [TPU 指尖（3MF）](../flexible-gripper/3mf/flexible-gripper-tpu.3mf?raw=true)。零件模型与图纸见[柔性夹爪目录](../flexible-gripper/)。
 
 <table width="100%">
 <thead>
@@ -379,7 +379,7 @@
 
 1080p／60fps 为 MJPG 输出模式；YUV 在 1920 × 1080 下为 5fps。规格书标注物距为 70cm 至无穷远，夹爪近距离拍摄需确认成像效果；100° 视场角未注明水平、垂直或对角线方向。
 
-第三视角桌面摄像头底座属于另一种安装方式，不计入本表；相关资源见[摄像头模组目录](../camera-module/)。
+第三视角桌面摄像头底座属于另一种安装方式，不计入本表；相关资源见[摄像头模组目录](../camera-module/)。下载[摄像头模组打印文件（3MF）](../camera-module/3mf/camera-module.3mf?raw=true)。
 
 <table width="100%">
 <thead>
